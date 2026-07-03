@@ -1,0 +1,167 @@
+{
+  "selection_strategy": "shared-scorer",
+  "ui_priority": "home-first",
+  "site_shape": {
+    "report_count": 649,
+    "max_level": 3,
+    "deep_report_count": 399,
+    "level_1_count": 50,
+    "level_counts": {
+      "1": 50,
+      "2": 200,
+      "3": 399
+    },
+    "max_children_any_node": 4,
+    "p90_children": 4,
+    "p90_topic_children": 4,
+    "avg_children": 2.4,
+    "primary_branch_count": 50,
+    "visible_nodes_depth_2": 250,
+    "visible_nodes_depth_3": 649,
+    "max_depth": 2,
+    "max_breadth": 399,
+    "breadth_by_depth": {
+      "0": 50,
+      "1": 200,
+      "2": 399
+    },
+    "p90_title_length": 17,
+    "root_density_tier": "very-dense",
+    "top_branch_density_counts": {
+      "sparse": 0,
+      "balanced": 50,
+      "dense": 0,
+      "very-dense": 0
+    },
+    "long_title_branch_count": 0,
+    "single_root_tree": false,
+    "topic_labels": [
+      "What Are Alabama's Most Significant UFO Incidents?",
+      "What Really Happened in Alaska's UFO Skies?",
+      "Why Arizona Became a UFO State",
+      "What Really Happened in Arkansas Skies?",
+      "Why California Became A UFO Hotspot",
+      "What Really Happened in Colorado's UFO History?",
+      "Connecticut UFOs: From Colonial Legends to Modern...",
+      "What Really Happened in Delaware's UFO Record?",
+      "What Makes Florida a Hotspot for UFO Sightings?",
+      "What Really Happened in Georgia's Most Famous UFO...",
+      "What Really Happened in Hawaii's UFO Stories?",
+      "What Makes Idaho a Key UFO Hotspot?",
+      "What Are the Most Notable UFO Sightings in Illinois?",
+      "What Makes Indiana’s UFO History Unique and Noteworthy?",
+      "What Really Happened in Iowa's UFO Cases?",
+      "What Did Kansas Really See?",
+      "What Really Happened in Kentucky's UFO Stories?",
+      "What Really Happened in Louisiana's UFO Files?",
+      "What Makes Maine a Hotspot for UFO Sightings?",
+      "Maryland’s UFO Mysteries: Close Encounters and Radar...",
+      "What Really Happened in Massachusetts Skies?",
+      "Michigan’s Most Notable UFO Sightings and Investigations",
+      "What Really Happened in Minnesota's Skies?",
+      "Mississippi",
+      "What Really Happened in Missouri's UFO Hotspots?",
+      "Why Montana Became a UFO Landmark",
+      "What Really Happened in Nebraska's UFO Record?",
+      "Why Nevada Became UFO Country",
+      "Why New Hampshire Became UFO Country",
+      "What Really Happened in New Jersey's UFO Stories?",
+      "Why New Mexico Became UFO Country",
+      "What Really Happened in New York's UFO Skies?",
+      "What Really Happened in North Carolina's UFO Skies?",
+      "Why North Dakota Matters in UFO History",
+      "Why Ohio Became a UFO State",
+      "Why Oklahoma Became a UFO State",
+      "Why Oregon Matters In UFO History",
+      "What Really Happened in Pennsylvania's UFO Cases?",
+      "What Rhode Island's UFO Reports Really Show",
+      "What Makes South Carolina's UFO Story Different?",
+      "What Really Happened in South Dakota's UFO Files?",
+      "What Keeps Tennessee's UFO Stories Alive?",
+      "Why Texas Became a UFO Archive",
+      "What Makes Utah's UFO History So Persistent?",
+      "What Makes Vermont's UFO Stories Endure?",
+      "What Really Happened Over Virginia?",
+      "Why Washington Shaped UFO History",
+      "What Really Haunts West Virginia's UFO Lore?",
+      "What Really Made Wisconsin a UFO State?",
+      "What Really Happened in Wyoming Skies?"
+    ]
+  },
+  "selected": {
+    "visual_profile": "compact",
+    "layout_archetype": "compact-grid",
+    "home_layout_mode": "vertical",
+    "auto_home_layout_mode": "catalog",
+    "hierarchy_viz_mode": "hybrid",
+    "palette": "forge-slate",
+    "motif": "horizon"
+  },
+  "candidates": [
+    {
+      "profile": "compact",
+      "layout": "compact-grid",
+      "home_score": 58,
+      "article_score": 18,
+      "interaction_score": 13,
+      "score": 3700,
+      "reasons": [
+        "compact profile suits large hierarchies",
+        "compact-grid handles dense trees",
+        "compact-grid suits hybrid graph/list layout"
+      ]
+    },
+    {
+      "profile": "atlas",
+      "layout": "dossier",
+      "home_score": 28,
+      "article_score": 36,
+      "interaction_score": 16,
+      "score": 2800,
+      "reasons": [
+        "dossier improves dense article branches",
+        "atlas+dossier suits hybrid hierarchy"
+      ]
+    },
+    {
+      "profile": "compact",
+      "layout": "atlas",
+      "home_score": 34,
+      "article_score": 12,
+      "interaction_score": 13,
+      "score": 2320,
+      "reasons": [
+        "compact profile suits large hierarchies"
+      ]
+    },
+    {
+      "profile": "editorial",
+      "layout": "dossier",
+      "home_score": 12,
+      "article_score": 34,
+      "interaction_score": 14,
+      "score": 1900,
+      "reasons": [
+        "dossier improves dense article branches"
+      ]
+    },
+    {
+      "profile": "atlas",
+      "layout": "atlas",
+      "home_score": 12,
+      "article_score": 18,
+      "interaction_score": 16,
+      "score": 1460,
+      "reasons": []
+    },
+    {
+      "profile": "editorial",
+      "layout": "magazine",
+      "home_score": 12,
+      "article_score": 16,
+      "interaction_score": 14,
+      "score": 1360,
+      "reasons": []
+    }
+  ]
+}
